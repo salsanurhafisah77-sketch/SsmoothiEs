@@ -9,7 +9,7 @@ const errorEl = document.getElementById('payment-error');
 const TIPE_BOLEH = ['image/jpeg', 'image/png', 'image/webp'];
 const MAX_BYTES = 5 * 1024 * 1024;
 
-// Tampilan QRIS dijalankan PERTAMA, tidak bergantung pada data pesanan
+
 document.querySelectorAll('input[name="metode"]').forEach(input => {
     input.addEventListener('change', tampilkanArea);
 });
@@ -23,7 +23,7 @@ try {
     pesanan = null;
 }
 
-// Gambar QRIS: coba beberapa kemungkinan nama file sampai ada yang ketemu
+
 const QRIS_KANDIDAT = [
     'asset/qris.png', 'asset/QRIS.png', 'asset/Qris.png',
     'asset/qris.jpg', 'asset/qris.jpeg', 'asset/qris.webp'

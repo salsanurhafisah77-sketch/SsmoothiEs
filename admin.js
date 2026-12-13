@@ -1,5 +1,4 @@
-// ===== Pengaturan login admin (GANTI password ini!) =====
-// Catatan: karena hanya localStorage, ini cuma pengaman ringan, bukan keamanan sungguhan.
+
 const ADMIN_USER = 'admin';
 const ADMIN_PASS = 'admin123';
 
@@ -8,7 +7,7 @@ const KEY_SESI = 'ssmoothies_admin';
 
 const $ = s => document.querySelector(s);
 
-// Semua data dari pelanggan WAJIB di-escape sebelum masuk innerHTML (cegah XSS)
+
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => (
     { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
 ));

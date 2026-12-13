@@ -4,7 +4,6 @@ const KEY_RIWAYAT = 'ssmoothies_riwayat';
 const elKosong = document.getElementById('nota-kosong');
 const elIsi = document.getElementById('nota-isi');
 
-// Data dari pelanggan WAJIB di-escape sebelum masuk innerHTML
 function esc(v) {
     return String(v ?? '').replace(/[&<>"']/g, c => (
         { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
@@ -24,8 +23,7 @@ function baca(key, bawaan) {
     }
 }
 
-// Ambil pesanan terakhir; status terbaru diambil dari riwayat
-// (admin mengubah status di riwayat)
+
 function ambilPesanan() {
     const terakhir = baca(KEY_TERAKHIR, null);
     if (!terakhir) return null;
@@ -38,7 +36,7 @@ function ambilPesanan() {
     return terkini || terakhir;
 }
 
-// teks & warna per status
+
 function infoStatus(status) {
     switch (status) {
         case 'Menunggu Verifikasi':
