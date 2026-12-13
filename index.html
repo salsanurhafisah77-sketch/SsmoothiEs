@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="asset/smoothiescard.png">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="detail.css">
+    <link rel="stylesheet" href="responsive.css">
+
+    <title>SsmoothiEs</title>
+</head>
+<body>
+
+    <header>
+         <nav class="navbar">
+            <a class="logo" href="#home">SsmoothiEs</a>
+
+             <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false">☰</button> 
+
+                <ul id="nav-menu" class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#bestseller"class="nav-link">Best Seller</a></li>
+                <li><a href="#whyus"class="nav-link">Why Us</a></li>
+                <li><a href="#menu"class="nav-link">Katalog</a></li>
+                <li><a href="menu.html"class="nav-link">Menu</a></li>
+            </ul>
+
+            <a href="keranjang.html" class="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cart-count">0</span>
+            </a>
+        </nav> 
+        <hr>
+    </header>
+
+    <section id="home">
+        <div class="container">
+            <div class="home-text">
+                <h1> Refresh Your Day <br> One Sip at a Time!</h1>
+                <p class="desc">Enjoy fresh, delicious smoothies made from your favorite fruits!</p>
+
+                <div class="home-btn">
+                    <a href="menu.html" class="btn-order">Pesan</a>
+                    <a href="https://wa.me/081575805034" class="btn-contact">Kontak</a>
+                </div>
+
+                <div class="home-tag">
+                    <span class="tag">Buah Segar</span>
+                    <span class="tag">Bahan Alami</span>
+                    <span class="tag">Rasa Berkualitas</span>
+                </div>
+            </div>
+
+            <div class="home-image">
+                <img src="asset/smoothies.png" alt="Smoothies">
+            </div>
+        </div>
+    </section>
+
+    <section id="bestseller">
+        <div class="container">
+            <div class="bestseller-text">
+                <p class="desc">Paling banyak dipesan</p>
+                <h1>Best Seller</h1>
+            </div>
+
+            <div class="bestseller-order">
+                    <a href="menu.html" class="btn-btn">Pesan</a>
+            </div>
+        </div>
+
+        <div class="bestseller-card">
+            <div class="card">
+
+                <img src="asset/BlueLagoonKiwi.png" alt="yah hilang">
+                <h3>Blue Lagoon Kiwi Bowl</h3>
+                <p>Sweet & fruity. </p>
+                <h5>Rp. 76.000</h5>
+                
+                <div class="button-harga">
+
+                    <div class="detail-produk"
+                            data-name="Blue Lagoon Kiwi Bowl"
+                            data-price="Rp. 80.000"
+                            data-description="Sweet & fruity. Lembutnya stroberi dan raspberry dingin dengan taburan puffed quinoa, chia seeds, cacao nibs, irisan pisang, dan buckwheat renyah."
+                            data-ingredients="Stroberi | Raspberry | Pisang beku | Puffed quinoa | Kelapa parut | Chia seeds | Cacao nibs | Kacang almond | Buckwheat"
+                            data-calories="± 420–470 kkal">
+                            Detail
+                        </div>
+                    
+                    <button class="bestseller-btn add-cart"
+                        data-id="1"
+                            data-nama="Blue Lagoon Kiwi Bowl"
+                            data-harga="76000"
+                            data-gambar="asset/BlueLagoonKiwi.png">
+                            Tambah
+                    </button>
+
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="asset/banana-almond.png" alt="Smoothies">
+                <h3>Banana Almond Oatmeal Bowl</h3>
+                <p>Warm, hearty, & nutty. </p>
+                <h5>Rp. 55.000</h5>
+                <div class="button-harga">
+                    <div class="detail-produk"
+                            data-name="Banana Almond Oatmeal Bowl"
+                            data-price="Rp. 55.000"
+                            data-description="Warm, hearty, & nutty. Bubur oatmeal lembut dengan irisan pisang segar, blueberry, kacang almond utuh, chia seeds, dan selai kacang creamy."
+                            data-ingredients="Rolled oats | Susu | Pisang | Blueberry | Kacang almond | Selai kacang | Chia seeds | Biji wijen | Madu"
+                            data-calories="180 kkal">
+                            Detail
+                    </div>
+                    
+                    <button class="bestseller-btn add-cart"
+                        data-id="1"
+                        data-nama="Banana Almond Oatmeal Bowl"
+                        data-harga="55000"
+                        data-gambar="asset/banana-almond.png">
+                        Tambah
+                    </button>
+
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="asset/smoothies-avocado.png" alt="Smoothies">
+                <h3>Green Avocado Berry Smoothie Bowl</h3>
+                <p>Creamy & refreshing. </p>
+                <h5>Rp. 50.000</h5>
+                <div class="button-harga">
+                    <div class="detail-produk"
+                            data-name="Green Avocado Berry Smoothie Bowl"
+                            data-price="Rp. 50.000"
+                            data-description="Creamy & refreshing. Lembutnya alpukat dan sayuran hijau dingin dengan topping irisan pisang, stroberi, raspberry, blueberry, chia seeds, dan coconut flakes."
+                            data-ingredients="Pisang beku | Bayam / Matcha | Stroberi | Raspberry | Blueberry | Chia seeds | Coconut flakes"
+                            data-calories="± 410–460 kkal">
+                            Detail
+                    </div>
+
+                    <button class="bestseller-btn add-cart"
+                        data-id="3"
+                        data-nama="Green Avocado Berry Smoothie Bowl"
+                        data-harga="50000"
+                        data-gambar="asset/smoothies-avocado.png">
+                        Tambah
+                    </button>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="whyus">
+            <div class="whyus-container">
+                <div class="whyus-left">
+                    <h2>WHY CHOOSE US?</h2>
+                    <img src="asset/CrimsonPomegranate&Blackberry.png" alt="Why Us">
+                </div>
+
+                <div class="whyus-right">
+                    <div class="whyus-card">
+                        <h6>Fresh Fruits, Better Taste, Happier Days!</h6>
+                        <p>SsmoothiEs hadir untuk menemani harimu dengan minuman yang segar, lezat, dan menyenangkan. Kami menggunakan buah-buahan pilihan dengan perpaduan rasa yang menarik. Setiap smoothie dibuat dengan penuh perhatian untuk memberikan pengalaman menikmati minuman buah yang menyegarkan di setiap tegukan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="option">
+            <div class="option-container">
+                <div class="card-option">
+                    <h3>Fresh Ingredients</h3>
+                    <p>Menggunakan buah-buahan segar pilihan untuk menghasilkan minuman yang berkualitas dan nikmat.</p>
+                </div>
+
+                <div class="card-option">
+                    <h3>Healthy & Nutritious</h3>
+                    <p>Menghadirkan minuman buah yang menyegarkan dengan kandungan nutrisi alami dari buah.</p>
+                </div>
+
+                <div class="card-option">
+                    <h3>Delicious Variety</h3>
+                    <p>Menyediakan berbagai pilihan rasa smoothie dan jus yang lezat sesuai selera pelanggan.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu">
+            <div class="menu-container">
+                <div class="menu-text">
+                    <h2>MENU</h2>
+                    <p>Pilih Smoothie sesuai seleramu</p>
+                </div>
+
+                <div class="menu-button">
+                    <button class="btn-order" onclick="window.location.href='menu.html'"> Order Now </button>
+                </div>
+            </div>
+        </section>
+        
+        <section id="menu-katalog">
+            <div class="menu-katalog-container">
+                <div class="mk-card">
+                    <img src="asset/apbkiw.png" alt="yah hilang">
+                    <h3>Green Apple Kiwi Smoothie Bowl</h3>
+                    <p>Crisp & refreshing.</p>
+                    <h5>Rp. 80.000</h5>
+
+                    <div class="btnmk">
+                        <div class="detail-produk"
+                            data-name="Green Apple Kiwi Smoothie Bowl"
+                            data-price="Rp. 80.000"
+                            Crisp & refreshing. Perpaduan asam-manis buah hijau dingin dengan potongan apel segar, kiwi, dan bola buah naga yang ringan menyegarkan."
+                            data-ingredients="Alpukat|Pisang| Greek buah naga putih| apel hijau"
+                            data-calories="± 360–410 kkal">
+                            Detail
+                        </div>
+
+                        <div class="btn-tambah add-cart"
+                            data-id="1"
+                            data-nama="Green Apple Kiwi Smoothie Bowl"
+                            data-harga="80000"
+                            data-gambar="asset/apbkiw.png">
+                            Tambah
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mk-card">
+                    <img src="asset/banana-almond.png" alt="Smoothies">
+                    <h3>Banana Almond Oatmeal Bowl</h3>
+                    <p>Warm, hearty, & nutty. </p>
+                    <h5>Rp. 55.000</h5>
+
+                    <div class="btnmk">
+                        <div class="detail-produk"
+                            data-name="Banana Almond Oatmeal Bowl"
+                            data-price="Rp. 55.000"
+                            data-description="Warm, hearty, & nutty. Bubur oatmeal lembut dengan irisan pisang segar, blueberry, kacang almond utuh, chia seeds, dan selai kacang creamy."
+                            data-ingredients="Rolled oats | Susu | Pisang | Blueberry | Kacang almond | Selai kacang | Chia seeds | Biji wijen | Madu"
+                            data-calories="180 kkal">
+                            Detail
+                        </div>
+                        <div class="btn-tambah add-cart"
+                             data-id="1"
+                            data-nama="Banana Almond Oatmeal Bowl"
+                            data-harga="55000"
+                            data-gambar="asset/banana-almond.png">
+                            Tambah
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mk-card">
+                    <img src="asset/dragbanakis (1).png" alt="yah hilang">
+                    <h3>Pink Dragon Cookies Bowl</h3>
+                    <p>Light & creamy.</p>
+                    <h5>Rp. 70.000</h5>
+
+                    <div class="btnmk">
+                        <div class="detail-produk"
+                            data-name="Pink Dragon Cookies Bowl"
+                            data-price="Rp. 70.000"
+                            data-description="Sweet & playful. Lembutnya buah naga merah dingin dengan potongan pisang, bola buah naga putih, bunga edible, dan chocolate chip cookies renyah."
+                            data-ingredients="Buah naga merah | Pisang beku | Buah naga putih | Chocochip cookies | Edible flowers | Sugar pearls"
+                            data-calories="± 520–600 kkal">
+                            Detail
+                        </div>
+
+                        <div class="btn-tambah add-cart"
+                            data-id="1"
+                            data-nama="Pink Dragon Cookies Bowl"
+                            data-harga="70000"
+                            data-gambar="asset/dragbanakis (1).png">
+                            Tambah
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mk-card">
+                    <img src="asset/blueberry-banana.png" alt="yah hilang">
+                    <h3>Berry Acai Smoothie Bowl</h3>
+                    <p>Fresh & tangy.</p>
+                    <h5>Rp. 65.000</h5>
+
+                    <div class="btnmk">
+                        <div class="detail-produk"
+                           data-name="Berry Acai Smoothie Bowl"
+                            data-price="Rp. 65.000"
+                            data-description="Paduan acai berry dingin dengan topping buah potong segar, oat, dan chia seeds yang kaya antioksidan."
+                            data-ingredients="Acai Berry|Pisang|Yogurt|Susu"
+                            data-calories="± 420–480 kkal kkal">
+                            Detail
+                        </div>
+
+                        <div class="btn-tambah add-cart"
+                            data-id="1"
+                            data-nama="Berry Acai Smoothie Bowl"
+                            data-harga="65000"
+                            data-gambar="aasset/blueberry-banana.png">
+                            Tambah
+                        </div>
+                    </div>
+                </div>
+            </div>
+             <button class="btn-viewall" onclick="window.location.href='menu.html'">View All</button>
+        </section>
+
+
+        <div class="detail-modal" id="detailModal">
+            <div class="detail-content">
+
+                <button type="button" id="closeDetail" class="close-detail">
+                    &times;
+                </button>
+
+                <h2 id="detailName"></h2>
+                <h3 id="detailPrice"></h3>
+                <p id="detailDescription"></p>
+
+                <div class="detail-section">
+                    <h4>Komposisi</h4>
+                    <ul id="detailIngredients"></ul>
+                </div>
+
+                <div class="detail-section">
+                    <h4>Informasi Kalori</h4>
+                    <p id="detailCalories"></p>
+                    <small>Estimasi kalori per porsi</small>
+                </div>
+            </div>
+        </div>
+
+
+        <section id="review">
+
+            <div class="review-text">
+                    <h2>WHAT THEY SAY?</h2>
+                </div>
+
+            <div class="review-container">
+                <div class="review-card">
+                    <h6>Sasa</h6>
+                    
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>"Baru pertama kali memesan di sini dan langsung suka. Buah-buahannya terasa sangat segar, tekstur smoothie-nya kental, dan manisnya pas dari buah asli. Porsinya cukup mengenyangkan untuk sarapan sehat."</p>
+
+            </div>
+
+            <div class="review-card">
+                    <h6>Cawa</h6>
+
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    
+                    <p>"Selalu menjadi pilihan andalan setelah selesai olahraga. Perpaduan rasa buah dan topping-nya seimbang, tidak kemanisan, dan bikin kenyang lebih lama. Praktis sekali bagi yang sedang menjaga pola makan."</p>
+
+            </div>
+
+            <div class="review-card">
+                    <h6>Naila</h6>
+
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>"Variasi menunya lengkap dan tampilannya sangat menarik. Topping-nya diberikan dalam porsi yang royal, pengemasan rapi sehingga tetap dingin saat sampai, dan kualitas rasanya selalu terjaga di setiap pesanan."</p>
+
+            </div>
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <div class="footer-container">
+
+                <div class="footer-brand">
+                    <h2>SsmoothiEs</h2>
+                    <p>
+                        Fresh fruits, fresh mood.<br>
+                        Nikmati kesegaran buah dalam setiap tegukan.
+                    </p>
+                </div>
+
+                <div class="footer-info">
+
+                    <div class="footer-section">
+                        <h3>Social Media</h3>
+                        <div class="social-icons">
+                            <a href="https://www.instagram.com/salsanhfs" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.instagram.com/salsanhfs" aria-label="TikTok">
+                                <i class="fab fa-tiktok"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="footer-section">
+                        <h3>Location</h3>
+                        <p>
+                            <i class="fas fa-map-marker-alt"></i>
+                            Bandung, Indonesia
+                        </p>
+                    </div>
+
+                    <div class="footer-section">
+                        <h3>Contact</h3>
+                        <p>
+                            <i class="fas fa-envelope"></i>
+                            ssmoothies@gmail.com
+                        </p>
+                        <p>
+                            <i class="fas fa-phone"></i>
+                            081575805034
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 SsmoothiEs. All rights reserved.</p>
+            </div>
+        </footer>
+
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <script src="script.js"></script>
+        <script src="detail.js"></script>
+</body>
+</html>

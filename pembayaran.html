@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembayaran | SsmoothiEs</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section class="payment-section">
+        <div class="payment-container">
+
+            <h2>Pembayaran</h2>
+            <p class="payment-total">Total: <strong id="total-pembayaran">Rp0</strong></p>
+
+            <div class="payment-method">
+                <h3>Metode Pembayaran</h3>
+
+                <label class="method-option">
+                    <input type="radio" name="metode" value="QRIS" checked>
+                    <span>QRIS</span>
+                </label>
+
+                <label class="method-option">
+                    <input type="radio" name="metode" value="COD">
+                    <span>Cash on Delivery (COD)</span>
+                </label>
+            </div>
+
+            <div id="qris-area">
+                <h3>Scan QRIS untuk Membayar</h3>
+
+                <!-- src diisi oleh pembayaran.js (mencoba beberapa nama file) -->
+                <img id="qris-img" alt="QRIS SsmoothiEs" class="qris-image"
+                     style="display:block;max-width:280px;width:100%;margin:10px auto;">
+                <p id="qris-missing" style="display:none;color:#c0392b;">
+                    Gambar QRIS tidak ditemukan. Simpan gambarnya di <code>asset/qris.png</code>.
+                </p>
+
+                <p>Silakan scan QRIS di atas, lalu upload bukti pembayaran.</p>
+
+                <label for="bukti-pembayaran">Upload Bukti Pembayaran (wajib)</label>
+                <input type="file" id="bukti-pembayaran" accept="image/png,image/jpeg,image/webp">
+                <img id="bukti-preview" alt="Preview bukti" style="display:none;max-width:200px;margin-top:10px;border-radius:8px;">
+            </div>
+
+            <div id="cod-area" style="display: none;">
+                <p>Bayar tunai saat pesanan tiba. Pesanan COD harus <strong>disetujui admin</strong>
+                   terlebih dahulu sebelum diproses.</p>
+            </div>
+
+            <p id="payment-error" style="color:#c0392b;display:none;"></p>
+
+            <button id="btn-konfirmasi" class="payment-button">
+                Konfirmasi Pesanan
+            </button>
+
+        </div>
+    </section>
+
+    <script src="pembayaran.js"></script>
+</body>
+</html>

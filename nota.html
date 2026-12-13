@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nota Pesanan | SsmoothiEs</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="nota.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="nota-page">
+
+        <!-- Tampil kalau belum ada pesanan -->
+        <section id="nota-kosong" class="nota-card nota-kosong" hidden>
+            <h1>Belum ada pesanan</h1>
+            <p>Nota akan muncul setelah kamu menyelesaikan pembayaran.</p>
+            <a class="nota-btn primary" href="index.html">Kembali ke Beranda</a>
+        </section>
+
+        <!-- Diisi oleh js/nota.js -->
+        <section id="nota-isi" class="nota-card" hidden></section>
+
+    </main>
+
+    <script src="nota.js"></script>
+</body>
+</html>

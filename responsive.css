@@ -1,0 +1,1032 @@
+html, body {
+    overflow-x: hidden;
+}
+
+img{
+    max-width: 100%;
+}
+
+.cart-icon,
+.cart-icon i {
+    color: var(--txt-nav);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.cart-icon:hover,
+.cart-icon:hover i,
+.cart-icon.active,
+.cart-icon.active i {
+    color: var(--btn-home);
+    text-decoration: none;
+}
+
+/* penanda menu aktif*/
+.nav-menu a {
+    border-radius: 20px;
+    box-shadow: inset 0 0 0 1.5px transparent;
+    transition: color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav-menu a:hover {
+    color: var(--btn-home);
+    background-color: color-mix(in srgb, var(--btn-home) 12%, transparent);
+    text-decoration: none;
+}
+
+.nav-menu a.active,
+.nav-menu a.active:hover {
+    color: var(--text-harga);
+    background-color: var(--whyus-card-r);
+    box-shadow: inset 0 0 0 1.5px var(--btn-home);
+    text-decoration: none;
+}
+
+
+@media (min-width: 901px) {
+    .navbar.scrolled .logo,
+    .navbar.scrolled .cart-icon,
+    .navbar.scrolled .cart-icon i,
+    .navbar.scrolled .nav-menu a:not(.active) {
+        color: var(--bg-main);
+    }
+}
+
+/* HP: logo, cart & burger di navbar gelap */
+@media (max-width: 900px) {
+    .navbar.scrolled .logo,
+    .navbar.scrolled .cart-icon,
+    .navbar.scrolled .cart-icon i,
+    .navbar.scrolled .burger {
+        color: var(--bg-main);
+    }
+}
+/* laptop kecil */
+@media (max-width: 1280px) {
+    .container {
+        width: auto;
+    }
+
+    #halaman-menu {
+        margin: 20px 100px;
+    }
+}
+/* tablet lanscape */
+@media (max-width: 1100px) {
+    /* Navbar */
+    .navbar {
+        padding: 16px 30px 10px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-menu {
+        gap: 4px;
+    }
+
+    .nav-menu a {
+        font-size: 16px;
+        padding: 0.5rem 0.7rem;
+    }
+
+    /* Home */
+    .home-text {
+        padding-left: 20px;
+    }
+
+    #home h1 {
+        font-size: 42px;
+        margin-bottom: 30px;
+    }
+
+    #home p {
+        font-size: 20px;
+    }
+
+    /* Best seller */
+    .bestseller-card {
+        gap: 20px;
+        padding: 40px 16px;
+    }
+
+    .card {
+        margin: 0 12px 20px;
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .card h3 {
+        font-size: 22px;
+    }
+
+    /* Why us */
+    .whyus-container {
+        margin: 0 10px;
+        padding: 30px 20px;
+    }
+
+    .whyus-left,
+    .whyus-right {
+        flex: 1 1 0;
+        min-width: 0;
+    }
+
+    .whyus-right .whyus-card {
+        width: 100%;
+        height: auto;
+        min-height: 360px;
+        margin-left: 0;
+    }
+
+    .whyus-card h6 {
+        font-size: 26px;
+    }
+
+    .whyus-card p {
+        font-size: 18px;
+    }
+
+    /* Option */
+    .option-container {
+        margin: 10px 20px;
+    }
+
+    /* Menu */
+    #menu {
+        margin: 10px 40px;
+    }
+
+    /* Katalog */
+    .menu-katalog-container {
+        margin: 0 20px;
+    }
+
+    .mk-card {
+        margin: 30px 10px;
+    }
+
+    .btnmk {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .detail-produk,
+    .btn-tambah {
+        padding: 6px 18px;
+    }
+
+    /* Halaman menu */
+    #halaman-menu {
+        margin: 20px 60px;
+    }
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        padding: 14px 20px;
+    }
+
+    .logo {
+        order: 1;
+    }
+
+    .cart-icon {
+        order: 2;
+        margin-right: 14px;
+    }
+
+    .burger {
+        display: block;
+        order: 3;
+        font-size: 24px;
+        line-height: 1;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        transform: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 4px;
+        padding: 14px 20px 18px;
+        background-color: var(--bg-main);
+        border-bottom: 1px solid var(--txt-nav);
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-menu a {
+        justify-content: center;
+        width: 100%;
+        font-size: 17px;
+        padding: 0.6rem 1rem;
+    }
+
+    /* ---------- Home ---------- */
+    #home {
+        padding-top: 76px;
+        margin-bottom: 0;
+    }
+
+    #home .container {
+        flex-direction: column;
+        gap: 10px;
+        margin: 10px 0;
+        padding: 10px 20px 20px;
+    }
+
+    .home-text {
+        width: 100%;
+        padding-left: 0;
+        text-align: center;
+    }
+
+    #home h1 {
+        font-size: 38px;
+        margin-bottom: 20px;
+    }
+
+    #home p {
+        margin-top: 0;
+        font-size: 19px;
+    }
+
+    .home-btn {
+        margin: 20px 0;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .home-tag {
+        margin: 10px 0;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home-image {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .home-image img {
+        width: 100%;
+        max-width: 360px;
+        height: auto;
+        transform: none;
+    }
+
+    /* bestseller 3 kolom lebih kecil */
+    .card h3 {
+        font-size: 20px;
+    }
+
+    .card p {
+        font-size: 15px;
+    }
+
+    .card h5 {
+        font-size: 18px;
+    }
+
+    .card {
+        margin: 0 8px 20px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .button-harga .detail-produk,
+    .button-harga .bestseller-btn {
+        padding: 6px 14px;
+        font-size: 13px;
+    }
+
+    /* whyus*/
+    .whyus-container {
+        flex-direction: column;
+        gap: 20px;
+        margin: 0 10px;
+        padding: 30px 16px;
+    }
+
+    .whyus-left h2 {
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .whyus-left img {
+        display: block;
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+        margin: 10px auto 0;
+    }
+
+    .whyus-right .whyus-card {
+        min-height: 0;
+    }
+
+    .whyus-card h6 {
+        margin: 10px 10px 0;
+        padding: 16px 16px 4px;
+        font-size: 24px;
+    }
+
+    .whyus-card p {
+        margin: 6px 10px 10px;
+        padding: 10px 16px 16px;
+        font-size: 17px;
+    }
+
+    /* ---------- Option ---------- */
+    .option-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+        margin: 10px 20px;
+        padding: 30px 10px;
+    }
+
+    /* ---------- Menu header ---------- */
+    #menu {
+        margin: 10px 24px;
+    }
+
+    .menu-text h2 {
+        font-size: 30px;
+    }
+
+    .menu-button .btn-order {
+        margin-right: 0;
+    }
+
+    /* ---------- Katalog: 2 kolom ---------- */
+    .menu-katalog-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin: 0 20px;
+    }
+
+    .mk-card {
+        margin: 30px 10px;
+    }
+
+    .mk-card img {
+        width: 50%;
+        height: auto;
+    }
+
+    /* ---------- Review: 1 kolom ---------- */
+    #review {
+        margin: 30px 20px;
+    }
+
+    .review-container {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 640px;
+        margin: 0 auto;
+        padding: 24px 0;
+    }
+
+    /* Halaman menu 2 kolom */
+    #halaman-menu {
+        margin: 90px 30px 20px;
+    }
+
+    .menu-html {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .card-menuu img {
+        width: 50%;
+        height: auto;
+    }
+
+    .btn-menuu {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .button-detail,
+    .button-tambah {
+        padding: 7px 18px;
+        font-size: 15px;
+    }
+
+    /* Footer  */
+    .footer-brand p {
+        max-width: none;
+    }
+
+    .footer-section p {
+        white-space: normal;
+    }
+}
+
+
+@media (max-width: 768px) {
+    #bestseller .container {
+        margin: 30px 16px;
+    }
+
+    .bestseller-card {
+        grid-template-columns: minmax(0, 1fr);
+        /* gambar card menonjol ke atas 90px, jadi butuh jarak antar card */
+        row-gap: 90px;
+        padding: 40px 16px 20px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 360px;
+        margin: 0 auto 20px;
+        justify-self: center;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .card h3 {
+        font-size: 22px;
+    }
+
+    .card p {
+        font-size: 16px;
+    }
+
+    .button-harga .detail-produk,
+    .button-harga .bestseller-btn {
+        padding: 7px 20px;
+        font-size: 14px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    /* Katalog 1 kolom */
+    .menu-katalog-container {
+        grid-template-columns: minmax(0, 1fr);
+        margin: 0 16px;
+    }
+
+    .mk-card {
+        margin: 24px 0;
+    }
+
+    .mk-card img {
+        width: 55%;
+        max-width: 200px;
+    }
+
+    .btnmk {
+        flex-wrap: nowrap;
+    }
+
+    /* Halaman menu 1 kolom */
+    #halaman-menu {
+        margin: 85px 16px 20px;
+    }
+
+    .menu-html {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .menuu-text {
+        margin-left: 6px;
+        font-size: 22px;
+    }
+
+    .card-menuu {
+        margin: 24px 0 10px;
+    }
+
+    .card-menuu img {
+        width: 55%;
+        max-width: 200px;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 40px 6% 20px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .footer-info {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        width: 100%;
+    }
+
+    .footer-section p {
+        white-space: normal;
+        word-break: break-word;
+        font-size: 14px;
+    }
+}
+
+/* hp */
+@media (max-width: 480px) {
+    /* Navbar */
+    .navbar {
+        padding: 12px 16px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    /* Home */
+    #home {
+        padding-top: 70px;
+    }
+
+    #home .container {
+        padding: 10px 16px 16px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+        margin-bottom: 16px;
+    }
+
+    #home p {
+        font-size: 17px;
+    }
+
+    .btn-order,
+    .btn-contact {
+        padding: 8px 22px;
+        font-size: 16px;
+    }
+
+    .tag {
+        width: auto;
+        height: auto;
+        margin: 4px;
+        padding: 3px 14px;
+        font-size: 13px;
+    }
+
+    .home-image img {
+        max-width: 280px;
+    }
+
+    /* Best seller header */
+    #bestseller .container {
+        margin: 24px 10px;
+    }
+
+    #bestseller h1 {
+        font-size: 26px;
+        padding: 5px 15px;
+    }
+
+    #bestseller .container p {
+        margin: 10px 15px;
+        font-size: 16px;
+    }
+
+    .bestseller-order .btn-btn {
+        margin-right: 0;
+        padding: 6px 16px;
+        font-size: 14px;
+    }
+
+    .bestseller-card {
+        padding: 40px 12px 10px;
+    }
+
+    .card {
+        max-width: 320px;
+    }
+
+    /* Why us */
+    .whyus-container {
+        margin: 0 6px;
+        padding: 24px 12px;
+    }
+
+    .whyus-left h2 {
+        font-size: 24px;
+    }
+
+    .whyus-card h6 {
+        font-size: 21px;
+        padding: 14px 12px 4px;
+    }
+
+    .whyus-card p {
+        font-size: 16px;
+        padding: 8px 12px 14px;
+    }
+
+    /* Option */
+    .option-container {
+        margin: 10px 12px;
+        padding: 24px 8px;
+    }
+
+    #option {
+        margin-top: -30px;
+    }
+
+    /* Menu header */
+    #menu {
+        margin: 10px 16px;
+    }
+
+    .menu-container {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .menu-text h2 {
+        font-size: 26px;
+    }
+
+    .menu-button .btn-order {
+        margin-left: 0;
+        font-size: 14px;
+    }
+
+    .btn-viewall {
+        margin: 10px auto 20px;
+    }
+
+    /* Review */
+    #review {
+        margin: 24px 16px;
+    }
+
+    .review-text h2 {
+        font-size: 24px;
+    }
+
+    .review-card {
+        padding: 16px;
+    }
+
+    /* Pembayaran */
+    .payment-section {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .payment-container {
+        padding: 20px 16px;
+    }
+
+    .qris-image {
+        width: 200px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+}
+
+/* =====================================================
+   KERANJANG  (pasangan: keranjang.html + cart.css)
+   Menggantikan blok @media di cart.css (boleh dihapus dari sana)
+   ===================================================== */
+@media (max-width: 1100px) {
+    .cart-layout {
+        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    .cart-container {
+        margin: 70px auto 30px;
+        padding: 16px;
+    }
+
+    .cart-container h1 {
+        font-size: 30px;
+    }
+
+    .cart-container .subtitle {
+        margin-bottom: 24px;
+    }
+
+    .cart-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cart-products,
+    .checkout-card {
+        padding: 20px;
+    }
+
+    .cart-item img {
+        width: 90px;
+        min-width: 90px;
+        height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .cart-container {
+        padding: 12px;
+    }
+
+    .cart-container h1 {
+        font-size: 26px;
+    }
+
+    .cart-products,
+    .checkout-card {
+        padding: 16px;
+        border-radius: 14px;
+    }
+
+    .cart-products h2,
+    .checkout-card h2 {
+        font-size: 20px;
+    }
+
+    .cart-item {
+        gap: 10px 12px;
+        flex-wrap: wrap;
+    }
+
+    .cart-item img {
+        width: 72px;
+        min-width: 72px;
+        height: auto;
+        margin-top: -10px;
+    }
+
+    .item-info {
+        flex: 1 1 140px;
+    }
+
+    .item-info h3 {
+        font-size: 16px;
+    }
+
+    .cart-item > strong {
+        margin-left: auto;
+    }
+
+    .quantity button {
+        width: 32px;
+        height: 32px;
+    }
+
+    /* 16px mencegah iOS zoom otomatis saat input difokus */
+    .checkout-card input[type="text"],
+    .checkout-card input[type="tel"],
+    .checkout-card textarea {
+        font-size: 16px;
+    }
+
+    .payment-option {
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    #qris-image {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+
+/* =====================================================
+   BEST SELLER: tombol "Order Now" tidak boleh kepotong
+   ===================================================== */
+#bestseller .container {
+    flex-wrap: wrap;
+    gap: 10px 20px;
+}
+
+#bestseller .bestseller-text {
+    min-width: 0;
+}
+
+.bestseller-order {
+    flex-shrink: 0;
+}
+
+.bestseller-order .btn-btn {
+    display: inline-block;
+    white-space: nowrap;
+    line-height: 1.4;
+}
+
+@media (max-width: 480px) {
+    /* kalau tidak muat sebaris, tombol turun ke bawah teks (sejajar teks) */
+    .bestseller-order {
+        margin: 0 15px 10px;
+    }
+}
+
+/* =====================================================
+   STATE: hover / active (diklik) / focus
+   ===================================================== */
+
+/* transisi halus untuk semua tombol */
+.btn-order,
+.btn-contact,
+.bestseller-order .btn-btn,
+.detail-produk,
+.btn-tambah,
+.button-detail,
+.button-tambah,
+.btn-viewall,
+.payment-button,
+#order-button,
+.quantity button,
+.remove-btn,
+.burger,
+.logo {
+    transition: background-color 0.2s ease, color 0.2s ease,
+                border-color 0.2s ease, transform 0.15s ease,
+                box-shadow 0.2s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* div yang berfungsi sebagai tombol */
+.button-detail,
+.button-tambah,
+.detail-produk,
+.btn-tambah {
+    cursor: pointer;
+    user-select: none;
+}
+
+/* kartu: transisi saat hover */
+.card,
+.mk-card,
+.card-menuu,
+.review-card,
+.tag {
+    transition: transform 0.3s ease, box-shadow 0.3s ease,
+                background-color 0.3s ease;
+}
+
+/*  HOVER: hanya perangkat dengan mouse*/
+@media (hover: hover) {
+    .logo:hover {
+        color: var(--btn-home);
+        text-decoration: none;
+    }
+
+    .burger:hover {
+        color: var(--btn-home);
+    }
+
+    .tag:hover {
+        background-color: color-mix(in srgb, var(--btn-home) 55%, transparent);
+        transform: translateY(-2px);
+    }
+
+    .card:hover,
+    .mk-card:hover,
+    .card-menuu:hover,
+    .review-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 22px rgba(135, 0, 44, 0.15);
+    }
+
+    .card-option h3 {
+        transition: color 0.2s ease;
+    }
+
+    .card-option:hover h3 {
+        color: var(--btn-home);
+    }
+
+    .footer-nav .nav-link a:hover {
+        color: var(--btn-home);
+    }
+
+    .quantity button:hover {
+        background-color: var(--text-harga);
+    }
+
+    .remove-btn:hover {
+        color: #6d0022;
+        text-decoration: underline;
+    }
+
+    .method-option:hover {
+        border-color: var(--btn-home);
+        background-color: #fff5f5;
+    }
+
+    #detailModal .close-detail:hover {
+        color: var(--btn-home);
+    }
+}
+
+/* pilihan metode pembayaran yang sedang terpilih */
+.method-option:has(input:checked) {
+    border-color: var(--btn-home);
+    background-color: #fff5f5;
+}
+
+/* saat tombol ditekan atau iklik*/
+.btn-order:active,
+.home-btn .btn-order:active,
+.menu-button .btn-order:active {
+    background-color: #C8405C;
+    border-color: #C8405C;
+    color: #fff;
+    transform: scale(0.96);
+}
+
+.btn-contact:active,
+.home-btn .btn-contact:active {
+    background-color: #C8405C;
+    border-color: #C8405C;
+    color: #fff;
+    transform: scale(0.96);
+}
+
+.bestseller-order .btn-btn:active {
+    background-color: var(--txt-nav);
+    color: var(--card-mk);
+    transform: scale(0.96);
+}
+
+.detail-produk:active,
+.btn-tambah:active,
+.button-harga .detail-produk:active,
+.button-harga .bestseller-btn:active,
+.button-detail:active,
+.button-tambah:active {
+    background-color: var(--btn-home);
+    border-color: var(--btn-home);
+    color: var(--bg-main);
+    transform: scale(0.95);
+}
+
+.btn-viewall:active {
+    background-color: var(--btn-home);
+    border-color: var(--btn-home);
+    color: #fff;
+    transform: scale(0.96);
+}
+
+.payment-button:active {
+    background: #7d4651;
+    transform: scale(0.98);
+}
+
+#order-button:active {
+    background-color: #2e1d20;
+    transform: scale(0.98);
+}
+
+.quantity button:active {
+    transform: scale(0.88);
+}
+
+.remove-btn:active {
+    transform: scale(0.95);
+}
+
+.method-option:active {
+    transform: scale(0.99);
+}
+
+.social-icons a:active {
+    transform: scale(0.92);
+}
+
+.burger:active {
+    transform: scale(0.88);
+}
+
+.nav-menu a:active {
+    color: var(--text-harga);
+    transform: scale(0.97);
+}
+
+/* ---------- FOCUS: navigasi keyboard ---------- */
+a:focus-visible,
+button:focus-visible,
+.burger:focus-visible {
+    outline: 3px solid rgba(232, 93, 117, 0.55);
+    outline-offset: 3px;
+}

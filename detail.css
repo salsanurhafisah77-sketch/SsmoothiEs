@@ -1,0 +1,152 @@
+:root {
+    --bg-main: #FFF0F3;
+    --txt-nav: #512026;
+    --txt-h1-home: #5C0808;
+    --txt-p-home: #000000;
+    --btn-home: #E85D75;
+    --btn-outline-home: #FFF7F5;
+    --text-p-bst: #BD3D59;
+    --txt-card-p-bst: #6B4141;
+    --text-harga: #87002C;
+    --whyus-card-r: #FFE1E9;
+    --bg-menu: #FCE8EC;
+    --card-mk: #F4A6B7;
+    --p-mk: #6B4141;
+    --txt-btn-card: #702D43;
+    --footer: #ED7A8E;
+
+    
+}
+
+#detailModal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, 0.55);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#detailModal.active {
+    display: flex;
+}
+
+
+
+/* KOTAK POP-UP */
+#detailModal .detail-content {
+    background: var(--bg-main);
+    width: 100%;
+    max-width: 500px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 30px;
+    border-radius: 18px;
+    position: relative;
+    animation: modalShow 0.3s ease;
+}
+
+.detail-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.detail-modal.active {
+    display: flex;
+}
+
+/* ANIMASI */
+@keyframes modalShow {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TOMBOL CLOSE */
+#detailModal .close-detail {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    border: none;
+    background: transparent;
+    font-size: 30px;
+    color: var(--txt-nav);
+    cursor: pointer;
+}
+
+/* JUDUL DAN HARGA */
+#detailModal .detail-header{
+    padding-right: 25px;
+    margin-bottom: 15px;
+    color: var(--txt-nav);
+    font-weight: 900;
+}
+
+#detailModal .detail-header h2 {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--txt-nav);
+}
+
+#detailModal .detail-header h3 {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--text-harga);
+}
+
+/* DESKRIPSI */
+#detailModal .detail-description p {
+    color: var(--txt-card-p-bst);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* KOMPOSISI */
+#detailModal .detail-info,
+#detailModal .detail-calories {
+    margin-top: 22px;
+    border-top: 1px solid #edcbd4;
+    padding-top: 15px;
+}
+
+#detailModal .detail-info h4,
+#detailModal .detail-calories h4 {
+    color: var(--txt-nav);
+    font-size: 17px;
+    font-weight: 800;
+}
+
+#detailModal .detail-info ul {
+    padding-left: 20px;
+    color: var(--txt-card-p-bst);
+    line-height: 1.9;
+}
+
+/* KALORI */
+#detailModal .detail-calories p {
+    color: var(--text-harga);
+    font-size: 21px;
+    font-weight: 800;
+}
+
+@media (max-width: 576px) {
+    #detailModal .detail-content {
+        padding: 25px 20px;
+    }
+
+    #detailModal .detail-header h2 {
+        font-size: 21px;
+    }
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin | SsmoothiEs</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="stylesheet" href="admin.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- LOGIN -->
+<section id="login-view" class="login-wrap">
+    <form id="login-form" class="card login-card">
+        <h1>SsmoothiEs Admin</h1>
+        <p class="muted">Masuk untuk mengelola pesanan</p>
+        <label>Username <input type="text" id="login-email" required autocomplete="username"></label>
+        <label>Password <input type="password" id="login-password" required autocomplete="current-password"></label>
+        <p id="login-error" class="error" hidden></p>
+        <button type="submit" class="btn primary" id="login-btn">Masuk</button>
+    </form>
+</section>
+
+<!-- DASHBOARD -->
+<div id="app-view" hidden>
+    <header class="topbar">
+        <h1>SsmoothiEs Admin</h1>
+        <div class="topbar-right">
+            <span id="admin-email" class="muted"></span>
+            <button class="btn" id="btn-refresh">Muat ulang</button>
+            <button class="btn" id="btn-logout">Keluar</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="stats">
+            <div class="card stat"><span class="muted">Total pesanan</span><strong id="stat-total">0</strong></div>
+            <div class="card stat warn"><span class="muted">Perlu tindakan</span><strong id="stat-pending">0</strong></div>
+            <div class="card stat"><span class="muted">Sedang diproses</span><strong id="stat-proses">0</strong></div>
+            <div class="card stat ok"><span class="muted">Pendapatan (lunas)</span><strong id="stat-income">Rp0</strong></div>
+        </section>
+
+        <section class="toolbar">
+            <div class="tabs" id="tabs">
+                <button class="tab active" data-filter="pending">Perlu tindakan</button>
+                <button class="tab" data-filter="Diproses">Diproses</button>
+                <button class="tab" data-filter="Selesai">Selesai</button>
+                <button class="tab" data-filter="Ditolak">Ditolak</button>
+                <button class="tab" data-filter="semua">Semua</button>
+            </div>
+            <input type="search" id="search" placeholder="Cari nama / telepon / ID...">
+        </section>
+
+        <section class="card table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Waktu</th><th>Pelanggan</th><th>Total</th>
+                        <th>Metode</th><th>Pembayaran</th><th>Status</th><th></th>
+                    </tr>
+                </thead>
+                <tbody id="tbody"></tbody>
+            </table>
+            <p id="empty" class="muted center" hidden>Tidak ada pesanan.</p>
+        </section>
+    </main>
+</div>
+
+<!-- DETAIL MODAL -->
+<div id="modal" class="modal" hidden>
+    <div class="modal-box card">
+        <button class="modal-close" id="modal-close" aria-label="Tutup">&times;</button>
+        <div id="modal-content"></div>
+    </div>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+
+<script src="admin.js"></script>
+</body>
+</html>
