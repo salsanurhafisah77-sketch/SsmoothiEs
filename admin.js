@@ -1,4 +1,3 @@
-
 const ADMIN_USER = 'admin';
 const ADMIN_PASS = 'admin123';
 
